@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>EduTrack VN — Quản lý Trường học, Điểm danh &amp; Học bạ</title>
+    <meta
+      name="description"
+      content="Hệ thống quản lý lớp học Tiếng Anh với giáo viên nước ngoài tại các trường liên kết: thời khóa biểu, điểm danh, nhật ký bài học, đánh giá 5 kỹ năng và báo cáo Excel."
+    />
+    <meta property="og:title" content="EduTrack VN — Quản lý Tiếng Anh với Giáo viên Nước ngoài" />
+    <meta
+      property="og:description"
+      content="Quản lý lớp học Tiếng Anh với giáo viên nước ngoài, điểm danh theo thời khóa biểu và theo dõi 5 kỹ năng Tiếng Anh trên máy tính và điện thoại."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var isExtSource = function (str) {
+          return typeof str === 'string' && /^(chrome|moz|safari-web)-extension:\/\//.test(str);
+        };
+        window.addEventListener(
+          'error',
+          function (event) {
+            var filename = event && event.filename;
+            var stack = event && event.error && event.error.stack;
+            var onlyFromExtension =
+              isExtSource(filename) ||
+              (typeof stack === 'string' &&
+                stack.indexOf('chrome-extension://') !== -1 &&
+                stack.indexOf(window.location.origin) === -1);
+            if (onlyFromExtension) {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+            }
+          },
+          true,
+        );
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "EduTrack VN — Quản lý Trường học, Điểm danh & Học bạ",
+  "description": "Ứng dụng quản lý trường học đa nền tảng (máy tính và điện thoại) tích hợp hệ thống điểm danh trực tuyến, sổ điểm học tập và cổng đăng nhập riêng cho Quản trị viên, Giáo viên và Phụ huynh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
